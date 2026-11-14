@@ -273,3 +273,7 @@ html.films-open,html.films-open body{overflow:hidden}
   .cards,.shots{grid-template-columns:1fr}
   .foot--links{flex-direction:column;align-items:flex-start}
 }
+
+/* thank-you page */
+.thanks{padding-top:calc(env(safe-area-inset-top,0px) + 140px);min-height:80vh;display:grid;align-content:start;gap:24px;border-top:0}
+.thanks .huge{margin:0}

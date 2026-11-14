@@ -197,5 +197,6 @@
     ].join("\n");
     location.href = "mailto:hello@revframestudio.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     status.textContent = "Your email app is opening. Press Send to deliver your brief.";
+    setTimeout(() => { location.href = "/thanks/"; }, 1200);
   });
 })();
