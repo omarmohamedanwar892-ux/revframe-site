@@ -11,7 +11,7 @@
     concerts: [
       ["cairokee-live.mp4", "Cairokee — Live"],
       ["tul8te-live.mp4", "Tul8te — Live"],
-      ["concerts-mix.mp4", "Concerts Mix"],
+      ["concerts-mix.mp4?v=2", "Concerts Mix"],
       ["amer-marwan-pablo.mp4", "Amer × Marwan Pablo"],
       ["cairokee-beanos.mp4", "Cairokee — Beanos"],
       ["cairokee-stavolta.mp4", "Cairokee — Stavolta"],
